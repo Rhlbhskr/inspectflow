@@ -1,0 +1,13 @@
+{
+  "client": "Northline Retail",
+  "supplier": "Duneleaf Foods",
+  "reviewer": "Nora Haddad",
+  "checklistId": "template-2",
+  "language": "eng+ara",
+  "synthetic": true,
+  "documents": [
+    { "filename": "2100-invoice.pdf", "kind": "Invoice" },
+    { "filename": "2100-label.png", "kind": "Artwork" }
+  ]
+}
+

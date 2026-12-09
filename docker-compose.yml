@@ -1,0 +1,31 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      INSPECTFLOW_DATA_DIR: /data/workspace
+      INSPECTFLOW_OCR_ENGINE: ${INSPECTFLOW_OCR_ENGINE:-paddle}
+      PADDLE_PDX_CACHE_HOME: /data/paddle
+      ENABLE_LIVE_AI: ${ENABLE_LIVE_AI:-false}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
+    volumes:
+      - workspace:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/status', timeout=4)"]
+      interval: 8s
+      timeout: 5s
+      retries: 8
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+volumes:
+  workspace:
+

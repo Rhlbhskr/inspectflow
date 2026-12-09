@@ -1,0 +1,6 @@
+method,cases,fields,exactMatch,normalizedMatch,missingPrecision,missingRecall,fieldTranscriptCharacterErrorRate,findingPrecision,findingRecall,findingF1,meanMs,medianMs,failureRate,reviewSignalRate,sequentialDocumentsPerSecond,reportReliability
+native-pdf,56,936,0.931624,0.931624,0.0,,,1.0,1.0,1.0,18.291,17.497,0.0,0.142857,54.670255,
+invoice-ocr,56,936,1.0,1.0,,,0.0,1.0,1.0,1.0,1477.879,1359.008,0.0,0.071429,0.676645,
+label-ocr,56,392,0.744898,0.744898,0.235294,1.0,0.242941,0.3125,1.0,0.47619,832.824,780.937,0.0,0.5,1.200734,
+invoice-hybrid,56,936,1.0,1.0,,,,1.0,1.0,1.0,573.008,451.002,0.0,0.071429,1.745177,1.0
+label-hybrid,56,392,0.744898,0.744898,0.235294,1.0,,0.3125,1.0,0.47619,1317.666,1255.833,0.0,0.5,0.758917,1.0

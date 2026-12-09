@@ -1,0 +1,1103 @@
+[
+  {
+    "reference": "IF-DEMO-2100",
+    "client": "Northline Retail",
+    "supplier": "Duneleaf Foods",
+    "reviewer": "Nora Haddad",
+    "category": "Food packaging",
+    "status": "Awaiting Review",
+    "days": 15,
+    "variant": "complete",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2100-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-DUP\nInvoice date: 2026-11-30\nSupplier: Duneleaf Foods\nSupplier address: 14 Seafield Road, Example City\nClient: Northline Retail\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nSilver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2100\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2100-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Silver Dune Tea\nBrand: Duneleaf\nSKU: SDT-2100\nModel: SDT-A\nNet quantity: 250 g\nCountry of origin: UAE\nManufacturer: Duneleaf Foods\nBatch number: B2100\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: Tea and natural flavour\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-DUP",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Duneleaf Foods",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Northline Retail",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Silver Dune Tea",
+        "brand": "Duneleaf",
+        "sku": "SDT-2100",
+        "model": "SDT-A",
+        "netQuantity": "250 g",
+        "origin": "UAE",
+        "manufacturer": "Duneleaf Foods",
+        "batch": "B2100",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "Tea and natural flavour",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Silver Dune Tea",
+          "SDT-2100",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "SDT-A",
+          "Duneleaf",
+          "250 g",
+          "UAE",
+          "Duneleaf Foods",
+          "B2100"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2101",
+    "client": "Quayfield Trading",
+    "supplier": "Aster Quay Products",
+    "reviewer": "Mina Chen",
+    "category": "General consumer goods",
+    "status": "Awaiting Review",
+    "days": 15,
+    "variant": "missing-origin",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2101-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2101\nInvoice date: 2026-11-30\nSupplier: Aster Quay Products\nSupplier address: 14 Seafield Road, Example City\nClient: Quayfield Trading\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nCoastline Travel Flask | CTF-2101 | 12 | 10.50 | 126.00 | Retail carton | CTF-A | Aster Quay | 500 ml | UAE | Aster Quay Products | B2101\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2101-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Coastline Travel Flask\nBrand: Aster Quay\nSKU: CTF-2101\nModel: CTF-A\nNet quantity: 500 ml\nManufacturer: Aster Quay Products\nBatch number: B2101\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: See product specifications\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2101",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Aster Quay Products",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Quayfield Trading",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Coastline Travel Flask",
+        "brand": "Aster Quay",
+        "sku": "CTF-2101",
+        "model": "CTF-A",
+        "netQuantity": "500 ml",
+        "manufacturer": "Aster Quay Products",
+        "batch": "B2101",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Coastline Travel Flask",
+          "CTF-2101",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "CTF-A",
+          "Aster Quay",
+          "500 ml",
+          "UAE",
+          "Aster Quay Products",
+          "B2101"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2102",
+    "client": "Harbor Market Co.",
+    "supplier": "Vela Meadow Labs",
+    "reviewer": "Samir Aziz",
+    "category": "Cosmetic packaging",
+    "status": "Approved",
+    "days": 15,
+    "variant": "missing-batch",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2102-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2102\nInvoice date: 2026-11-30\nSupplier: Vela Meadow Labs\nSupplier address: 14 Seafield Road, Example City\nClient: Harbor Market Co.\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nCedar Cloud Balm | CCB-2102 | 12 | 10.50 | 126.00 | Retail carton | CCB-A | Vela Meadow | 30 g | UAE | Vela Meadow Labs | B2102\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2102-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Cedar Cloud Balm\nBrand: Vela Meadow\nSKU: CCB-2102\nModel: CCB-A\nNet quantity: 30 g\nCountry of origin: UAE\nManufacturer: Vela Meadow Labs\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: See product specifications\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2102",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Vela Meadow Labs",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Harbor Market Co.",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Cedar Cloud Balm",
+        "brand": "Vela Meadow",
+        "sku": "CCB-2102",
+        "model": "CCB-A",
+        "netQuantity": "30 g",
+        "origin": "UAE",
+        "manufacturer": "Vela Meadow Labs",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Cedar Cloud Balm",
+          "CCB-2102",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "CCB-A",
+          "Vela Meadow",
+          "30 g",
+          "UAE",
+          "Vela Meadow Labs",
+          "B2102"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2103",
+    "client": "Valegrove Supply",
+    "supplier": "Tideglass Manufacturing",
+    "reviewer": "Leila Rahman",
+    "category": "Electrical product labels",
+    "status": "Corrections Required",
+    "days": 12,
+    "variant": "unreadable",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2103-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2103\nInvoice date: 2026-11-30\nSupplier: Tideglass Manufacturing\nSupplier address: 14 Seafield Road, Example City\nClient: Valegrove Supply\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nTideglass Desk Light | TDL-2103 | 12 | 10.50 | 126.00 | Retail carton | TDL-A | Tideglass | 1 unit | UAE | Tideglass Manufacturing | B2103\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2103-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Tideglass Desk Light\nBrand: Tideglass\nSKU: TDL-2103\nModel: TDL-A\nNet quantity: 1 unit\nCountry of origin: [unreadable]\nManufacturer: Tideglass Manufacturing\nBatch number: B2103\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: See product specifications\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2103",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Tideglass Manufacturing",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Valegrove Supply",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Tideglass Desk Light",
+        "brand": "Tideglass",
+        "sku": "TDL-2103",
+        "model": "TDL-A",
+        "netQuantity": "1 unit",
+        "origin": "[unreadable]",
+        "manufacturer": "Tideglass Manufacturing",
+        "batch": "B2103",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Tideglass Desk Light",
+          "TDL-2103",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "TDL-A",
+          "Tideglass",
+          "1 unit",
+          "UAE",
+          "Tideglass Manufacturing",
+          "B2103"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2104",
+    "client": "Redwood Mercantile",
+    "supplier": "Duneleaf Foods",
+    "reviewer": "Nora Haddad",
+    "category": "Food packaging",
+    "status": "Documents Uploaded",
+    "days": 12,
+    "variant": "bad-total",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2104-invoice.pdf",
+        "kind": "Invoice",
+        "pages": []
+      },
+      {
+        "path": "2104-label.png",
+        "kind": "Artwork",
+        "pages": []
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2104",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Duneleaf Foods",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Redwood Mercantile",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "127.00",
+        "tax": "5.00",
+        "grandTotal": "132.00"
+      },
+      "product": {
+        "productName": "Saffron Trail Biscuits",
+        "brand": "Duneleaf",
+        "sku": "STB-2104",
+        "model": "STB-A",
+        "netQuantity": "300 g",
+        "origin": "UAE",
+        "manufacturer": "Duneleaf Foods",
+        "batch": "B2104",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "Tea and natural flavour",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Saffron Trail Biscuits",
+          "STB-2104",
+          "12",
+          "10.50",
+          "127.00",
+          "Retail carton",
+          "STB-A",
+          "Duneleaf",
+          "300 g",
+          "UAE",
+          "Duneleaf Foods",
+          "B2104"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2105",
+    "client": "Lumen District Stores",
+    "supplier": "Aster Quay Products",
+    "reviewer": "Mina Chen",
+    "category": "General consumer goods",
+    "status": "Approved",
+    "days": 12,
+    "variant": "sku-mismatch",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2105-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2105\nInvoice date: 2026-11-30\nSupplier: Aster Quay Products\nSupplier address: 14 Seafield Road, Example City\nClient: Lumen District Stores\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nPine Harbor Organizer | PHO-2105 | 12 | 10.50 | 126.00 | Retail carton | PHO-A | Aster Quay | 1 unit | UAE | Aster Quay Products | B2105\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2105-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Pine Harbor Organizer\nBrand: Aster Quay\nSKU: PHO-2105-X\nModel: PHO-A\nNet quantity: 1 unit\nCountry of origin: UAE\nManufacturer: Aster Quay Products\nBatch number: B2105\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: See product specifications\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2105",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Aster Quay Products",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Lumen District Stores",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Pine Harbor Organizer",
+        "brand": "Aster Quay",
+        "sku": "PHO-2105-X",
+        "model": "PHO-A",
+        "netQuantity": "1 unit",
+        "origin": "UAE",
+        "manufacturer": "Aster Quay Products",
+        "batch": "B2105",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Pine Harbor Organizer",
+          "PHO-2105",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "PHO-A",
+          "Aster Quay",
+          "1 unit",
+          "UAE",
+          "Aster Quay Products",
+          "B2105"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2106",
+    "client": "Stonepath Distribution",
+    "supplier": "Vela Meadow Labs",
+    "reviewer": "Samir Aziz",
+    "category": "Cosmetic packaging",
+    "status": "Awaiting Review",
+    "days": 9,
+    "variant": "missing-arabic",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2106-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2106\nInvoice date: 2026-11-30\nSupplier: Vela Meadow Labs\nSupplier address: 14 Seafield Road, Example City\nClient: Stonepath Distribution\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nPearl Vale Hand Cream | PVC-2106 | 12 | 10.50 | 126.00 | Retail carton | PVC-A | Vela Meadow | 75 ml | UAE | Vela Meadow Labs | B2106\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2106-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Pearl Vale Hand Cream\nBrand: Vela Meadow\nSKU: PVC-2106\nModel: PVC-A\nNet quantity: 75 ml\nCountry of origin: UAE\nManufacturer: Vela Meadow Labs\nBatch number: B2106\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: See product specifications\nSafety warnings: Store in a dry place"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2106",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Vela Meadow Labs",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Stonepath Distribution",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Pearl Vale Hand Cream",
+        "brand": "Vela Meadow",
+        "sku": "PVC-2106",
+        "model": "PVC-A",
+        "netQuantity": "75 ml",
+        "origin": "UAE",
+        "manufacturer": "Vela Meadow Labs",
+        "batch": "B2106",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place"
+      },
+      "lineItems": [
+        [
+          "Pearl Vale Hand Cream",
+          "PVC-2106",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "PVC-A",
+          "Vela Meadow",
+          "75 ml",
+          "UAE",
+          "Vela Meadow Labs",
+          "B2106"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2107",
+    "client": "Sundial Wholesale",
+    "supplier": "Tideglass Manufacturing",
+    "reviewer": "Leila Rahman",
+    "category": "Electrical product labels",
+    "status": "Archived",
+    "days": 9,
+    "variant": "bad-dates",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2107-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2107\nInvoice date: 2026-11-30\nSupplier: Tideglass Manufacturing\nSupplier address: 14 Seafield Road, Example City\nClient: Sundial Wholesale\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nCanopy Task Lamp | CTL-2107 | 12 | 10.50 | 126.00 | Retail carton | CTL-A | Tideglass | 1 unit | UAE | Tideglass Manufacturing | B2107\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2107-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Canopy Task Lamp\nBrand: Tideglass\nSKU: CTL-2107\nModel: CTL-A\nNet quantity: 1 unit\nCountry of origin: UAE\nManufacturer: Tideglass Manufacturing\nBatch number: B2107\nManufacturing date: 2026-11-01\nExpiry date: 2026-10-01\nIngredients: See product specifications\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2107",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Tideglass Manufacturing",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Sundial Wholesale",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Canopy Task Lamp",
+        "brand": "Tideglass",
+        "sku": "CTL-2107",
+        "model": "CTL-A",
+        "netQuantity": "1 unit",
+        "origin": "UAE",
+        "manufacturer": "Tideglass Manufacturing",
+        "batch": "B2107",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2026-10-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Canopy Task Lamp",
+          "CTL-2107",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "CTL-A",
+          "Tideglass",
+          "1 unit",
+          "UAE",
+          "Tideglass Manufacturing",
+          "B2107"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2108",
+    "client": "Northline Retail",
+    "supplier": "Duneleaf Foods",
+    "reviewer": "Nora Haddad",
+    "category": "Food packaging",
+    "status": "Approved",
+    "days": 9,
+    "variant": "duplicate",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2108-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-DUP\nInvoice date: 2026-11-30\nSupplier: Duneleaf Foods\nSupplier address: 14 Seafield Road, Example City\nClient: Northline Retail\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nSilver Dune Tea | SDT-2108 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2108\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2108-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Silver Dune Tea\nBrand: Duneleaf\nSKU: SDT-2108\nModel: SDT-A\nNet quantity: 250 g\nCountry of origin: UAE\nManufacturer: Duneleaf Foods\nBatch number: B2108\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: Tea and natural flavour\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-DUP",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Duneleaf Foods",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Northline Retail",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Silver Dune Tea",
+        "brand": "Duneleaf",
+        "sku": "SDT-2108",
+        "model": "SDT-A",
+        "netQuantity": "250 g",
+        "origin": "UAE",
+        "manufacturer": "Duneleaf Foods",
+        "batch": "B2108",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "Tea and natural flavour",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Silver Dune Tea",
+          "SDT-2108",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "SDT-A",
+          "Duneleaf",
+          "250 g",
+          "UAE",
+          "Duneleaf Foods",
+          "B2108"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2109",
+    "client": "Quayfield Trading",
+    "supplier": "Aster Quay Products",
+    "reviewer": "Mina Chen",
+    "category": "General consumer goods",
+    "status": "Corrections Required",
+    "days": 6,
+    "variant": "low-resolution",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2109-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2109\nInvoice date: 2026-11-30\nSupplier: Aster Quay Products\nSupplier address: 14 Seafield Road, Example City\nClient: Quayfield Trading\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nCoastline Travel Flask | CTF-2109 | 12 | 10.50 | 126.00 | Retail carton | CTF-A | Aster Quay | 500 ml | UAE | Aster Quay Products | B2109\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2109-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Coastline Travel Flask\nBrand: Aster Quay\nSKU: CTF-2109\nModel: CTF-A\nNet quantity: 500 ml\nCountry of origin: UAE\nManufacturer: Aster Quay Products\nBatch number: B2109\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: See product specifications\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2109",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Aster Quay Products",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Quayfield Trading",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Coastline Travel Flask",
+        "brand": "Aster Quay",
+        "sku": "CTF-2109",
+        "model": "CTF-A",
+        "netQuantity": "500 ml",
+        "origin": "UAE",
+        "manufacturer": "Aster Quay Products",
+        "batch": "B2109",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Coastline Travel Flask",
+          "CTF-2109",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "CTF-A",
+          "Aster Quay",
+          "500 ml",
+          "UAE",
+          "Aster Quay Products",
+          "B2109"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2110",
+    "client": "Harbor Market Co.",
+    "supplier": "Vela Meadow Labs",
+    "reviewer": "Samir Aziz",
+    "category": "Cosmetic packaging",
+    "status": "Documents Uploaded",
+    "days": 6,
+    "variant": "rotated",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2110-invoice.pdf",
+        "kind": "Invoice",
+        "pages": []
+      },
+      {
+        "path": "2110-label.png",
+        "kind": "Artwork",
+        "pages": []
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2110",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Vela Meadow Labs",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Harbor Market Co.",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Cedar Cloud Balm",
+        "brand": "Vela Meadow",
+        "sku": "CCB-2110",
+        "model": "CCB-A",
+        "netQuantity": "30 g",
+        "origin": "UAE",
+        "manufacturer": "Vela Meadow Labs",
+        "batch": "B2110",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Cedar Cloud Balm",
+          "CCB-2110",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "CCB-A",
+          "Vela Meadow",
+          "30 g",
+          "UAE",
+          "Vela Meadow Labs",
+          "B2110"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2111",
+    "client": "Valegrove Supply",
+    "supplier": "Tideglass Manufacturing",
+    "reviewer": "Leila Rahman",
+    "category": "Electrical product labels",
+    "status": "Approved",
+    "days": 6,
+    "variant": "multi-page",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2111-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2111\nInvoice date: 2026-11-30\nSupplier: Tideglass Manufacturing\nSupplier address: 14 Seafield Road, Example City\nClient: Valegrove Supply\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nTideglass Desk Light | TDL-2111 | 12 | 10.50 | 126.00 | Retail carton | TDL-A | Tideglass | 1 unit | UAE | Tideglass Manufacturing | B2111"
+          },
+          {
+            "page": 2,
+            "text": "Spare sample pack | SAMPLE-2111 | 2 | 5.00 | 10.00\nSubtotal: 136.00\nTax: 5.00\nGrand total: 141.00"
+          }
+        ]
+      },
+      {
+        "path": "2111-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Tideglass Desk Light\nBrand: Tideglass\nSKU: TDL-2111\nModel: TDL-A\nNet quantity: 1 unit\nCountry of origin: UAE\nManufacturer: Tideglass Manufacturing\nBatch number: B2111\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: See product specifications\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2111",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Tideglass Manufacturing",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Valegrove Supply",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "136.00",
+        "tax": "5.00",
+        "grandTotal": "141.00"
+      },
+      "product": {
+        "productName": "Tideglass Desk Light",
+        "brand": "Tideglass",
+        "sku": "TDL-2111",
+        "model": "TDL-A",
+        "netQuantity": "1 unit",
+        "origin": "UAE",
+        "manufacturer": "Tideglass Manufacturing",
+        "batch": "B2111",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Tideglass Desk Light",
+          "TDL-2111",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "TDL-A",
+          "Tideglass",
+          "1 unit",
+          "UAE",
+          "Tideglass Manufacturing",
+          "B2111"
+        ],
+        [
+          "Spare sample pack",
+          "SAMPLE-2111",
+          "2",
+          "5.00",
+          "10.00"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2112",
+    "client": "Redwood Mercantile",
+    "supplier": "Duneleaf Foods",
+    "reviewer": "Nora Haddad",
+    "category": "Food packaging",
+    "status": "Awaiting Review",
+    "days": 3,
+    "variant": "multi-item",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2112-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2112\nInvoice date: 2026-11-30\nSupplier: Duneleaf Foods\nSupplier address: 14 Seafield Road, Example City\nClient: Redwood Mercantile\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nSaffron Trail Biscuits | STB-2112 | 12 | 10.50 | 126.00 | Retail carton | STB-A | Duneleaf | 300 g | UAE | Duneleaf Foods | B2112\nSpare sample pack | SAMPLE-2112 | 2 | 5.00 | 10.00\nSubtotal: 136.00\nTax: 5.00\nGrand total: 141.00"
+          }
+        ]
+      },
+      {
+        "path": "2112-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Saffron Trail Biscuits\nBrand: Duneleaf\nSKU: STB-2112\nModel: STB-A\nNet quantity: 300 g\nCountry of origin: UAE\nManufacturer: Duneleaf Foods\nBatch number: B2112\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: Tea and natural flavour\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2112",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Duneleaf Foods",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Redwood Mercantile",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "136.00",
+        "tax": "5.00",
+        "grandTotal": "141.00"
+      },
+      "product": {
+        "productName": "Saffron Trail Biscuits",
+        "brand": "Duneleaf",
+        "sku": "STB-2112",
+        "model": "STB-A",
+        "netQuantity": "300 g",
+        "origin": "UAE",
+        "manufacturer": "Duneleaf Foods",
+        "batch": "B2112",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "Tea and natural flavour",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Saffron Trail Biscuits",
+          "STB-2112",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "STB-A",
+          "Duneleaf",
+          "300 g",
+          "UAE",
+          "Duneleaf Foods",
+          "B2112"
+        ],
+        [
+          "Spare sample pack",
+          "SAMPLE-2112",
+          "2",
+          "5.00",
+          "10.00"
+        ]
+      ]
+    }
+  },
+  {
+    "reference": "IF-DEMO-2113",
+    "client": "Lumen District Stores",
+    "supplier": "Aster Quay Products",
+    "reviewer": "Mina Chen",
+    "category": "General consumer goods",
+    "status": "Approved",
+    "days": 3,
+    "variant": "scanned",
+    "synthetic": true,
+    "documents": [
+      {
+        "path": "2113-invoice.pdf",
+        "kind": "Invoice",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Invoice number: INV-2113\nInvoice date: 2026-11-30\nSupplier: Aster Quay Products\nSupplier address: 14 Seafield Road, Example City\nClient: Lumen District Stores\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nPine Harbor Organizer | PHO-2113 | 12 | 10.50 | 126.00 | Retail carton | PHO-A | Aster Quay | 1 unit | UAE | Aster Quay Products | B2113\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00"
+          }
+        ]
+      },
+      {
+        "path": "2113-label.png",
+        "kind": "Artwork",
+        "pages": [
+          {
+            "page": 1,
+            "text": "Product name: Pine Harbor Organizer\nBrand: Aster Quay\nSKU: PHO-2113\nModel: PHO-A\nNet quantity: 1 unit\nCountry of origin: UAE\nManufacturer: Aster Quay Products\nBatch number: B2113\nManufacturing date: 2026-11-01\nExpiry date: 2027-11-01\nIngredients: See product specifications\nSafety warnings: Store in a dry place\nArabic text: بلد المنشأ: الإمارات العربية المتحدة"
+          }
+        ]
+      }
+    ],
+    "truth": {
+      "invoice": {
+        "invoiceNumber": "INV-2113",
+        "invoiceDate": "2026-11-30",
+        "supplier": "Aster Quay Products",
+        "supplierAddress": "14 Seafield Road, Example City",
+        "client": "Lumen District Stores",
+        "clientAddress": "8 Alder Wharf, Example City",
+        "currency": "AED",
+        "origin": "UAE",
+        "subtotal": "126.00",
+        "tax": "5.00",
+        "grandTotal": "131.00"
+      },
+      "product": {
+        "productName": "Pine Harbor Organizer",
+        "brand": "Aster Quay",
+        "sku": "PHO-2113",
+        "model": "PHO-A",
+        "netQuantity": "1 unit",
+        "origin": "UAE",
+        "manufacturer": "Aster Quay Products",
+        "batch": "B2113",
+        "manufactureDate": "2026-11-01",
+        "expiryDate": "2027-11-01",
+        "ingredients": "See product specifications",
+        "warnings": "Store in a dry place",
+        "arabic": "بلد المنشأ: الإمارات العربية المتحدة"
+      },
+      "lineItems": [
+        [
+          "Pine Harbor Organizer",
+          "PHO-2113",
+          "12",
+          "10.50",
+          "126.00",
+          "Retail carton",
+          "PHO-A",
+          "Aster Quay",
+          "1 unit",
+          "UAE",
+          "Aster Quay Products",
+          "B2113"
+        ]
+      ]
+    }
+  }
+]

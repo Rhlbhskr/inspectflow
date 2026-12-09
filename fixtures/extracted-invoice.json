@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "documentId": "2100-invoice",
+  "method": "pdf-text",
+  "fields": [
+    {
+      "key": "invoiceNumber",
+      "value": "INV-DUP",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Invoice number: INV-DUP",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "invoiceDate",
+      "value": "2026-11-30",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Invoice date: 2026-11-30",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "supplier",
+      "value": "Duneleaf Foods",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Supplier: Duneleaf Foods",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "supplierAddress",
+      "value": "14 Seafield Road, Example City",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Supplier address: 14 Seafield Road, Example City",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "client",
+      "value": "Northline Retail",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Client: Northline Retail",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "clientAddress",
+      "value": "8 Alder Wharf, Example City",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Client address: 8 Alder Wharf, Example City",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "currency",
+      "value": "AED",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Currency: AED",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "subtotal",
+      "value": "126.00",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Subtotal: 126.00",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "tax",
+      "value": "5.00",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Tax: 5.00",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "grandTotal",
+      "value": "131.00",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Grand total: 131.00",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "origin",
+      "value": "UAE",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Country of origin: UAE",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "line": null
+    },
+    {
+      "key": "taxRate",
+      "state": "missing",
+      "evidence": "",
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending",
+      "value": null,
+      "page": null,
+      "line": null
+    },
+    {
+      "key": "productName",
+      "value": "Silver Dune Tea",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "description",
+      "value": "Retail carton",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "sku",
+      "value": "SDT-2100",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "model",
+      "value": "SDT-A",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "brand",
+      "value": "Duneleaf",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "quantity",
+      "value": "12",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "unitPrice",
+      "value": "10.50",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "lineTotal",
+      "value": "126.00",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "netQuantity",
+      "value": "250 g",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "origin",
+      "value": "UAE",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "manufacturer",
+      "value": "Duneleaf Foods",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    },
+    {
+      "key": "batch",
+      "value": "B2",
+      "state": "extracted",
+      "page": 1,
+      "evidence": "Silver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2",
+      "line": 1,
+      "documentId": "2100-invoice",
+      "method": "pdf-text",
+      "review": "Pending"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "text": "COMMERCIAL INVOICE\nSYNTHETIC DEMONSTRATION   /   PAGE 1\nInvoice number: INV-DUP\nInvoice date: 2026-11-30\nSupplier: Duneleaf Foods\nSupplier address: 14 Seafield Road, Example City\nClient: Northline Retail\nClient address: 8 Alder Wharf, Example City\nCurrency: AED\nCountry of origin: UAE\nSilver Dune Tea | SDT-2100 | 12 | 10.50 | 126.00 | Retail carton | SDT-A | Duneleaf | 250 g | UAE | Duneleaf Foods | B2\nSubtotal: 126.00\nTax: 5.00\nGrand total: 131.00\nInspectFlow  /  Fictional example for engineering evaluation\n"
+    }
+  ],
+  "durationMs": 10.475800001586322
+}
